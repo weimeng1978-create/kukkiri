@@ -73,7 +73,8 @@ The release is a ready-to-run portable folder. It needs no installer and no sepa
    kukkiri_x64_nvidia_1.3.0.zip
    ```
 
-   The download is about 16.5 GB in total. Every part is required, and they must stay together in the same folder.
+   The download is about 18.6 GB (17.3 GiB) in total. Every part is required, and they must stay together in the
+   same folder. `SHA256SUMS.txt`, with SHA-256 checksums for all nine files, is attached to the same release.
 
 2. Extract `kukkiri_x64_nvidia_1.3.0.zip` with [7-Zip](https://www.7-zip.org/) or WinRAR. Keep the `.z01`–`.z08`
    files in the folder while extracting; Windows' built-in zip extractor cannot join split archives. For example,
