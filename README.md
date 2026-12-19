@@ -1,3 +1,5 @@
+**English** · [日本語](README.ja.md) · [Español](README.es.md) · [Português](README.pt.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
+
 <img src="docs/media/logo.png" width="96" alt="kukkiri logo">
 
 # kukkiri
